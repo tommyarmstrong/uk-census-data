@@ -1,4 +1,4 @@
-import type { CensusSeries } from "@/lib/nomis/types";
+import type { CensusSeries, JsonStatDataset } from "@/lib/nomis/types";
 import type { TopicChart } from "@/lib/topic-map";
 
 export const SAMPLE_CHART: TopicChart = {
@@ -29,7 +29,7 @@ export const SAMPLE_SERIES: CensusSeries = {
   fetchedAt: "2026-01-01T00:00:00.000Z",
 };
 
-export const SAMPLE_JSONSTAT = {
+export const SAMPLE_JSONSTAT: JsonStatDataset = {
   version: "2.0",
   class: "dataset",
   label: "Sex",
